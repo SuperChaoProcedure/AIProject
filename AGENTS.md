@@ -46,3 +46,16 @@
 ## 项目级技能
 
 清单、用法和升级方式见 `.workbuddy/skills/README.md`。项目级技能装在 `.workbuddy/skills/`，随仓库提交，不装用户级。
+
+## 项目级 GitHub MCP（github-local，已建好，禁止重复搭建）
+
+本仓库已内置项目级 GitHub MCP **`github-local`**，位于 `.workbuddy/mcp/github/`（`server.js` 零依赖 Node stdio 服务器，附 `mcp.json`、`README.md`、屏蔽 `credentials.json` 的 `.gitignore`）。
+
+**所有智能体注意：** 需要提交/推送本地文件到 GitHub、建仓库、查仓库时，**直接使用已有的 `github-local` 工具，不要重新编写 MCP 服务器或一次性脚本，不要另行注册新的 MCP，也不要改动 `.workbuddy/mcp/github/` 的结构**（除非用户明确要求修改该 MCP 本身）。
+
+- 可用工具：`github_status`、`git_status`、`git_commit`、`git_push`、`github_publish`（提交+推送一步完成）、`github_create_repo`、`github_list_repos`、`github_save_token`。
+- 若当前会话的工具列表里没有 `github-local` 的工具：说明该会话没有挂载它。告知用户到「千问办公 → 设置 → 连接器 → 自定义 MCP」确认 `github-local` 已启用，**不要**重建服务器、不要改用临时脚本替代。
+- 远端仓库：https://github.com/SuperChaoProcedure/AIProject.git （GitHub 账号 SuperChaoProcedure，默认分支 `main`），本地 `origin` 已配置。
+- 认证：PAT 保存在 `.workbuddy/mcp/github/credentials.json`（已 gitignore，**绝不提交、不回显**），也支持环境变量 `GITHUB_TOKEN` / `GH_TOKEN`。Fine-grained PAT 需 `Contents: Read and write`（建仓库另需 `Administration: Read and write`）。
+- 典型用法：提交并推送 → `github_publish`（`message` + 可选 `paths` 只提交指定文件）；先看状态 → `github_status` / `git_status`；新建远端仓库 → `github_create_repo`（默认私有，自动设为 origin）。
+- 修改服务器代码后用 `node .workbuddy/mcp/github/server.js --self-test` 自检；完整说明见 `.workbuddy/mcp/github/README.md`。本 MCP 有变更时同步更新本节。
