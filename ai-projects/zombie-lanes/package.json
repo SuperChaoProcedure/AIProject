@@ -1,0 +1,10 @@
+{
+  "name": "zombie-lanes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "三路突围：三车道自动射击打僵尸微信小游戏",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/sim.js"
+  }
+}

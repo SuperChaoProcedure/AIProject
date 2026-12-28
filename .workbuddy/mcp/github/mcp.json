@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "github-local": {
+      "command": "node",
+      "args": ["D:\\AIProject\\.workbuddy\\mcp\\github\\server.js"],
+      "env": {}
+    }
+  }
+}
