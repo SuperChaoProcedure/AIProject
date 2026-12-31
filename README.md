@@ -19,7 +19,6 @@
 | --- | --- | --- |
 | `ai-projects/sokoban-mini-game/` | 推箱子 · 微信小游戏：30 关，TypeScript + Canvas 2D 直接绘制，不依赖游戏引擎；同一份源码打出微信小游戏包和浏览器预览页 | [README](ai-projects/sokoban-mini-game/README.md) |
 | `ai-projects/zombie-lanes/` | 三路突围：三车道自动射击打僵尸微信小游戏，已发布为应用「三路突围」 | `ai-projects/zombie-lanes/` |
-| `ai-projects/virtual-fitting-room/` | MIRRA 3D 虚拟试衣间 MVP：React 19 + TS + Vite + Three.js / R3F，GLB 3D 模特与 3D 服装、骨骼绑定、Verlet 布料近似与椭圆碰撞、3D 射线拖拽与穿衣动画、真人照片 3D 立牌 + 试穿结果、前后对比、灵感册 | [README](ai-projects/virtual-fitting-room/README.md) |
 
 常用命令（在各自项目目录里执行）：
 
@@ -34,12 +33,6 @@ npm test             # 规则自测
 # 三路突围
 npm run build
 npm test
-
-# 虚拟试衣间（开发端口 5273）
-npm run dev
-npm test           # vitest：状态机 / 上传流程 / 几何 / 检测 / 3D 动画 / 布局 / GLB 资产 / 布料（45 项）
-npm run assets:generate    # 重新生成 3D 模特与服装 GLB
-node tools/verify-ui.mjs   # 需先 dev；Edge + playwright-core 端到端 79 项
 ```
 
 ## 产物存放约定

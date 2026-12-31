@@ -11,7 +11,6 @@
 | 项目 | 简介 | 文档 |
 | --- | --- | --- |
 | `sokoban-mini-game/` | 推箱子：30 关，TypeScript + Canvas 2D，微信小游戏 + 浏览器预览双产物 | [README](sokoban-mini-game/README.md) |
-| `virtual-fitting-room/` | MIRRA 3D 虚拟试衣间 MVP：React 19 + Three.js，拖拽穿衣、真人照片 3D 立牌 | [README](virtual-fitting-room/README.md) |
 | `zombie-lanes/` | 三路突围：三车道自动射击打僵尸微信小游戏 | [README](zombie-lanes/README.md) |
 
 ## 约定

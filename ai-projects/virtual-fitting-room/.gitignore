@@ -1,7 +1,0 @@
-node_modules
-dist
-tools/_debug
-*.local
-.env
-.env.local
-tools/_verify
